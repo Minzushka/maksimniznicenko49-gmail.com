@@ -1,4 +1,4 @@
-# Cześć, jestem Maksym! 👋
+## Cześć, jestem Maksym! 👋
 
 Mam 14 lat i uczę się w technikum na kierunku **technik programista**.
 Dopiero zaczynam swoją przygodę z programowaniem. Zacząłem we wrześniu 2026 roku.
